@@ -1,32 +1,37 @@
-# React + TypeScript + Vite
+# 🚀 Algorithm Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Интерактивный визуализатор алгоритмов сортировки, созданный для демонстрации работы структур данных и алгоритмов в реальном времени. Проект написан с упором на чистую архитектуру, производительность и современный UI.
 
-Currently, two official plugins are available:
+🔗 **[Посмотреть живое демо](https://ваша-ссылка-na-vercel.com)** *(добавьте ссылку после деплоя)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Возможности
 
-## React Compiler
+- 📊 **Визуализация в реальном времени:** Наблюдайте за работой алгоритмов с регулируемой скоростью.
+- 🧠 **Три алгоритма сортировки:** 
+  - Bubble Sort (Пузырьковая)
+  - Selection Sort (Выбором)
+  - Quick Sort (Быстрая)
+- 📈 **Статистика в реальном времени:** Подсчёт количества сравнений и перестановок для анализа временной сложности $O(N^2)$ vs $O(N \log N)$.
+- 🎛️ **Гибкое управление:** Изменение размера массива (10–100 элементов) и скорости анимации "на лету".
+- 🛑 **Безопасная отмена:** Возможность прервать выполнение алгоритма в любой момент без зависаний.
+- 📱 **Адаптивный дизайн:** Корректное отображение на мобильных устройствах и десктопах.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Технологический стек
 
-## Expanding the Oxlint configuration
+- **Frontend:** React 18, TypeScript
+- **Сборка:** Vite
+- **Стилизация:** Tailwind CSS
+- **Архитектура:** Разделение логики алгоритмов и UI-компонентов (Custom Hooks / Callbacks)
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## 🏗️ Архитектура проекта
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Проект построен по принципам чистой архитектуры:
+- `src/components/algorithms/` — изолированная бизнес-логика сортировки (не зависит от React).
+- `src/components/` — переиспользуемые UI-компоненты (`Bar`, `ControlPanel`, `Stats`).
+- `src/types/` — строгая типизация контрактов между алгоритмами и интерфейсом.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🚀 Как запустить локально
+
+1. Клонируйте репозиторий:
+   ```bash
+   git clone https://github.com/ВАШ_НИК/algo-visualizer.git
