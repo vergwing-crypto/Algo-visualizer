@@ -1,8 +1,8 @@
-Algorithm Visualizer
+#Algorithm Visualizer
 
 Интерактивный визуализатор алгоритмов сортировки, созданный для демонстрации работы структур данных и алгоритмов в реальном времени. Проект написан с упором на чистую архитектуру, производительность и современный UI.
 
-https://algoritmvisualizer.netlify.app/  
+Дема: https://algoritmvisualizer.netlify.app/  
 
 Возможности
 
