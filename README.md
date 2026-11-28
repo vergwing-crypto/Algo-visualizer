@@ -1,40 +1,38 @@
 # Algorithm Visualizer
 
-Интерактивный визуализатор алгоритмов сортировки, созданный для демонстрации работы структур данных и алгоритмов в реальном времени. Проект написан с упором на чистую архитектуру, производительность и современный UI.
+An interactive visualizer of sorting algorithms created to demonstrate the work of data structures and algorithms in real time. The project is written with a focus on clean architecture, productivity and modern UI.
 
-Демо: https://algoritmvisualizer.netlify.app/  
+Demo: https://algoritmvisualizer.netlify.app/  
 
-# Возможности
+# Opportunities
 
-Визуализация в реальном времени: ** Наблюдайте за работой алгоритмов с регулируемой скоростью.
-Три алгоритма сортировки:** 
-  - Bubble Sort (Пузырьковая)
-  - Selection Sort (Выбором)
-  - Quick Sort (Быстрая)
-Статистика в реальном времени:** Подсчёт количества сравнений и перестановок для анализа временной сложности $O(N^2)$ vs $O(N \log N)$.
-Гибкое управление:** Изменение размера массива (10–100 элементов) и скорости анимации "на лету".
-Безопасная отмена:** Возможность прервать выполнение алгоритма в любой момент без зависаний.
-Адаптивный дизайн:** Корректное отображение на мобильных устройствах и десктопах.
+Real-time visualization: **Observe the operation of algorithms at adjustable speed.
+Three sorting algorithms:** 
+  - Bubble Sort
+  - Selection Sort
+  - Quick Sort
+Real-time statistics:** Calculating the number of comparisons and permutations to analyze the time complexity $O(N2)$ vs $O(N \log N)$.
+Flexible control:** Change the size of the array (10-100 elements) and the animation speed "on the fly".
+Safely cancel:** Ability to interrupt the execution of the algorithm at any time without hanging.
+Adaptive design:** Correct display on mobile devices and desktops.
 
 <img width="1121" height="598" alt="изображение" src="https://github.com/user-attachments/assets/effa4caf-b75a-41e5-acb1-1f2855d6d3ef" />
 
-
-# Технологический стек
-
+# Technological Stack
 - **Frontend:** React 18, TypeScript
-- **Сборка:** Vite
-- **Стилизация:** Tailwind CSS
-- **Архитектура:** Разделение логики алгоритмов и UI-компонентов (Custom Hooks / Callbacks)
+- **Assembly:** Vite
+- **Stylization:** Tailwind CSS
+- **Architecture:** Separation of algorithm logic and UI components (Custom Hooks / Callbacks)
 
-# Архитектура проекта
+# Architecture of the project
 
-Проект построен по принципам чистой архитектуры:
-- `src/components/algorithms/` — изолированная бизнес-логика сортировки (не зависит от React).
-- `src/components/` — переиспользуемые UI-компоненты (`Bar`, `ControlPanel`, `Stats`).
-- `src/types/` — строгая типизация контрактов между алгоритмами и интерфейсом.
+The project is built on the principles of pure architecture:
+- `src/components/algorithms/` — isolated business logic sorting (not dependent on React).
+- `src/components/` — reused UI components (`Bar`, `ControlPanel`, `Stats`).
+- `src/types/` — strict typing of contracts between algorithms and interface.
 
-# Как запустить локально
+# How to run locally
 
-Клонируйте репозиторий:
+Clone the repository:
    ```bash
    git clone https://github.com/ВАШ_НИК/algo-visualizer.git
