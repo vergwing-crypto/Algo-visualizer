@@ -4,7 +4,7 @@ An interactive visualizer of sorting algorithms created to demonstrate the work 
 
 Demo: https://algoritmvisualizer.netlify.app/  
 
-# Opportunities
+## Opportunities
 
 Real-time visualization: **Observe the operation of algorithms at adjustable speed.
 Three sorting algorithms:** 
@@ -18,20 +18,20 @@ Adaptive design:** Correct display on mobile devices and desktops.
 
 <img width="1121" height="598" alt="изображение" src="https://github.com/user-attachments/assets/effa4caf-b75a-41e5-acb1-1f2855d6d3ef" />
 
-# Technological Stack
+## Technological Stack
 - **Frontend:** React 18, TypeScript
 - **Assembly:** Vite
 - **Stylization:** Tailwind CSS
 - **Architecture:** Separation of algorithm logic and UI components (Custom Hooks / Callbacks)
 
-# Architecture of the project
+## Architecture of the project
 
 The project is built on the principles of pure architecture:
 - `src/components/algorithms/` — isolated business logic sorting (not dependent on React).
 - `src/components/` — reused UI components (`Bar`, `ControlPanel`, `Stats`).
 - `src/types/` — strict typing of contracts between algorithms and interface.
 
-# How to run locally
+## How to run locally
 
 Clone the repository:
    ```bash
